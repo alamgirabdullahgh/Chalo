@@ -24,9 +24,9 @@ android {
     signingConfigs {
         create("release") {
             storeFile = file("chalo.keystore")
-            storePassword = "REMOVED"
-            keyAlias = "chalo"
-            keyPassword = "REMOVED"
+            storePassword = System.getenv("KS_PASS") ?: ""
+            keyAlias = System.getenv("KEY_ALIAS") ?: ""
+            keyPassword = System.getenv("KEY_PASS") ?: ""
         }
     }
 

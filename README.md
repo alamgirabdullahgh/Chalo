@@ -53,7 +53,7 @@
 
 ## আপনার করণীয় (এখন)
 
-1. GitHub → `Chalo` → **Settings → Secrets and variables → Actions** → চারটি secret: `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` (মান Claude-এর দেওয়া ফাইলে)। **চাবির ফাইলের ব্যাকআপ রাখুন**, হারালে পুরোনো অ্যাপের ওপর নতুন সংস্করণ ইনস্টল হবে না।
+1. GitHub → `Chalo` → **Settings → Secrets and variables → Actions** → চারটি secret আছে: `KEYSTORE_B64`, `KS_PASS`, `KEY_ALIAS`, `KEY_PASS`। কী ও পাসওয়ার্ড রিপোতে রাখা হয় না; হারালে বা বদলালে পুরনো অ্যাপের ওপর আপডেট বসবে না।
 2. **Actions** ট্যাব → **Build APK → Run workflow** চাপুন।
 3. **Releases** → `RickshawRide.apk` নামিয়ে ইনস্টল করুন (ফোনে "অজানা উৎস" অনুমতি লাগতে পারে)।
 4. বিল্ড ফেল করলে `build-logs` ব্রাঞ্চের `build-error.txt` Claude-কে দেখান।
